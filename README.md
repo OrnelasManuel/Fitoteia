@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌿 Fitoteia: Plataforma Botânica Interativa
 
-## Getting Started
+## 📖 Sobre o Projeto
 
-First, run the development server:
+A **Fitoteia** é um projeto de Iniciação Científica desenvolvido no curso de Análise e Desenvolvimento de Sistemas (ADS) da Fatec Botucatu .
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+O objetivo central desta plataforma é transformar o conhecimento botânico acadêmico em uma solução digital Open Source e de utilidade pública. O sistema atua como uma "enciclopédia" moderna e acessível, fornecendo informações estruturadas, seguras e curadas sobre plantas e ervas medicinais .
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Com um design inspirado no conceito de "Boticário Moderno" e paletas orgânicas, a plataforma visa democratizar o acesso a terapias herbais de forma segura, unindo tradição e rigor técnico.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 🚀 Funcionalidades Planejadas (MVP)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+A arquitetura de dados relacional e a interface estão sendo desenhadas para oferecer a melhor experiência :
 
-## Learn More
+- **Enciclopédia de Ervas:** Catálogo completo contendo nomes, benefícios, malefícios, contraindicações, referências e dados taxonômicos (Família, Gênero, Clima) .
+- **Extrações e Receitas:** Guias estruturados relacionando os métodos de preparo de cada erva .
+- **Busca por Sintomas:** Relacionamento entre os sintomas do usuário e as ervas recomendadas .
+- **Guia de Inteligência Artificial (Gemini RAG):** Um assistente contextual que responde dúvidas sobre botânica com base nos dados do site, equipado com regras estritas de escopo e filtros de custo .
+- **Painel Administrativo:** Área restrita para gestão de conteúdo da plataforma .
 
-To learn more about Next.js, take a look at the following resources:
+## 🛠️ Tecnologias Utilizadas
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Front-end & Framework:** Next.js (App Router) estilizado com CSS puro.
+- **Hospedagem:** Vercel .
+- **Autenticação:** Firebase Authentication (Painel Admin) .
+- **Banco de Dados & Mídia:** Firestore (estruturação JSON relacional) e Firebase Storage com compressão de imagens.
+- **Integração IA:** Google Gemini API com arquitetura RAG (Retrieval-Augmented Generation) .
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🌿 Design e Interface
 
-## Deploy on Vercel
+O desenvolvimento visual foca em usabilidade, com microinterações fluidas e responsividade. Utilizamos uma paleta de cores terrosas, com fundos _off-white/papiro_ e elementos em verde musgo/sálvia, aliados a tipografias serifadas clássicas e fontes sem serifa para garantir máxima escaneabilidade. Além disso, a plataforma é otimizada com tags _Open Graph_ dinâmicas para compartilhamento rico em redes sociais .
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🔮 Evolução Futura (Pós-MVP)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Implementação de acessibilidade avançada (a11y) .
+- Aba de comentários da comunidade .
+- Sistema de submissão de receitas de chás pelos usuários .
+
+---
+
+**Aviso de Segurança e Isenção de Responsabilidade:** O uso das informações botânicas fornecidas não substitui aconselhamento médico profissional. As respostas geradas pela IA podem conter dados externos à curadoria da plataforma e estão sujeitas a validação .
+
+_Projeto desenvolvido por Manuel Gomes de Ornelas Neto - Fatec Botucatu_
